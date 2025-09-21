@@ -1,0 +1,5 @@
+node_modules/
+.env
+# Ignore Salesforce and temp files
+.sfdx/
+basic.js

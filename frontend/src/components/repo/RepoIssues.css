@@ -1,0 +1,44 @@
+.issues-container {
+  margin-top: 2rem;
+  padding: 1rem;
+  border-top: 1px solid #ddd;
+}
+
+.issues-title {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.issues-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.issue-card {
+  background: #f9f9f9;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 1rem;
+  margin-bottom: 1rem;
+  transition: box-shadow 0.2s ease-in-out;
+}
+
+.issue-card:hover {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.issue-title {
+  font-size: 1.2rem;
+  margin-bottom: 0.5rem;
+}
+
+.issue-description {
+  margin-bottom: 0.5rem;
+  color: #555;
+}
+
+.issue-status {
+  font-size: 0.9rem;
+  color: #333;
+}

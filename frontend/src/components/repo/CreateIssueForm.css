@@ -1,0 +1,38 @@
+.create-issue-container {
+  margin-top: 2rem;
+  padding: 1rem;
+  border-top: 1px solid #ddd;
+}
+
+.create-issue-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.create-issue-form input,
+.create-issue-form textarea {
+  padding: 0.6rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+
+.create-issue-form textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+.create-issue-form button {
+  background-color: #007bff;
+  color: white;
+  padding: 0.6rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.create-issue-form button:hover {
+  background-color: #0056b3;
+}

@@ -1,0 +1,74 @@
+.all-repo-container {
+  padding: 20px;
+  color: white; /* default text color for container */
+}
+
+.all-repo-h2 {
+  margin-bottom: 20px;
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #ffffff; /* heading stays white */
+  text-align: center;
+}
+
+.repo-list {
+  display: flex;
+  flex-wrap: wrap; /* allows wrapping to the next line */
+  gap: 16px;       /* spacing between cards */
+  justify-content: center;
+}
+
+.repo-card {
+  flex: 1 1 calc(33.333% - 16px); /* 3 cards per row */
+  min-width: 250px;               /* don’t shrink too small */
+  max-width: 350px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 16px;
+  background: #ffffff; /* white cards for contrast */
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  color: #000; /* ensure card text is visible */
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.repo-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.repo-title {
+  font-size: 1.2rem;
+  font-weight: bold;
+  margin-bottom: 8px;
+  color: #111;
+}
+
+.repo-description {
+  margin-bottom: 10px;
+  font-size: 0.95rem;
+  color: #333;
+}
+
+.repo-meta {
+  font-size: 0.9rem;
+  color: #555;
+}
+
+
+.profile-btn {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.95rem;
+  transition: background 0.2s ease;
+}
+
+.profile-btn:hover {
+  background-color: #0056b3;
+}
